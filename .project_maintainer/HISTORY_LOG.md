@@ -39,3 +39,11 @@
 - 验证情况：确认 `project.config.json` 可解析，显示 AppID 为 `wx9b1861b15a6afefa`；16 个 JSON 文件可解析；所有 JS 文件通过 `node --check`。
 - 更新文件：`project.config.json`、`.project_maintainer/PROJECT_STATE.md`、`.project_maintainer/CURRENT_TASK.md`、`.project_maintainer/HISTORY_LOG.md`。
 - 后续建议：重新打开微信开发者工具项目，确认“云开发”按钮是否可点击；若仍不可点，检查当前微信号是否在该小程序项目成员中。
+
+### 2026-04-26：初始化 Git 并推送 GitHub
+
+- 任务：将当前预览版纳入 Git 管理，并上传到用户提供的 GitHub 仓库。
+- 完成内容：初始化 Git 仓库，切换分支为 `main`，提交 `1a1bf1d Initial preview version`，添加远端 `origin` 并推送到 `https://github.com/XiaoZhen-Y/AI_Study_Club.git`。
+- 验证情况：`main` 已跟踪 `origin/main`；最新提交在本地和远端一致。
+- 更新文件：Git 仓库元数据；维护记录随后更新。
+- 后续建议：后续每个稳定功能点单独提交，避免预览版和云开发部署变更混在一起。

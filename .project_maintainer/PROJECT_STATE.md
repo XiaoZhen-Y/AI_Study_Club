@@ -8,6 +8,7 @@
 
 ## 当前结构
 
+- Git 远端：`https://github.com/XiaoZhen-Y/AI_Study_Club.git`
 - `miniprogram/`：小程序源码。
 - `miniprogram/services/dataService.js`：V0 唯一业务数据入口。
 - `miniprogram/services/cloudService.js`：云开发初始化、云函数调用和大屏监听入口。
@@ -21,7 +22,8 @@
 ## 当前状态
 
 - 已完成：项目骨架、页面、组件、本地模拟数据服务、`首页 / 我的` tabBar、NASA 复古未来视觉、管理员控制台入口、云开发配置开关、统一云函数、基础文档。
-- 进行中：等待微信开发者工具 GUI 编译验证。
+- 已完成：Git 初始化，首个预览版提交并推送到 GitHub `main`。
+- 进行中：等待微信开发者工具 GUI 编译验证和云开发部署。
 - 已知问题：已配置正式 AppID；当前 `cloudConfig.enableCloud` 默认关闭；需要云环境 ID、数据库集合和云函数部署后才能使用云端数据。
 
 ## 运行与验证

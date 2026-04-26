@@ -7,8 +7,8 @@
 
 ## 当前状态
 
-- 状态：已完成云开发骨架接入，等待用户配置云环境并部署云函数。
-- 最近进展：新增 `cloudConfig`、`cloudService`、统一云函数 `api`；`dataService` 支持云端异步调用并失败回退本地；大屏支持监听 `votes` 集合变化并保留定时刷新兜底。
+- 状态：已完成云开发骨架接入和 GitHub 首次推送，等待用户配置云环境并部署云函数。
+- 最近进展：初始化 Git 仓库，创建提交 `1a1bf1d Initial preview version`，推送到 `https://github.com/XiaoZhen-Y/AI_Study_Club.git` 的 `main` 分支。
 - 阻塞项：已写入正式 AppID；还需要用户在微信开发者工具中重新打开项目、开通云开发、填写云环境 ID、创建数据库集合、上传部署云函数。
 
 ## 验证计划
@@ -20,4 +20,5 @@
 
 - AppID 已配置为 `wx9b1861b15a6afefa`。
 - 启用云开发前，按 `docs/CLOUD_SETUP.md` 填写 `miniprogram/config/cloudConfig.js` 并部署 `cloudfunctions/api`。
+- Git 远端为 `origin = https://github.com/XiaoZhen-Y/AI_Study_Club.git`。
 - 管理员权限正式版已走云函数和 `adminUsers` 集合；本地 `adminService` 只作为未启用云开发时的模拟。
