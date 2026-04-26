@@ -1,0 +1,160 @@
+.admin {
+  position: relative;
+  overflow: hidden;
+  padding-bottom: 56rpx;
+}
+
+.admin::before {
+  content: "";
+  position: absolute;
+  right: -140rpx;
+  top: 80rpx;
+  width: 360rpx;
+  height: 360rpx;
+  border-radius: 50%;
+  border: 2rpx solid rgba(107, 226, 255, 0.32);
+  box-shadow: inset 0 0 0 34rpx rgba(255, 248, 231, 0.05);
+}
+
+.admin-hero {
+  position: relative;
+  z-index: 1;
+  padding-top: 20rpx;
+}
+
+.eyebrow {
+  display: block;
+  margin-bottom: 8rpx;
+  color: #6be2ff;
+  font-size: 20rpx;
+  letter-spacing: 2rpx;
+}
+
+.theme-modern .eyebrow {
+  color: #2f6fed;
+}
+
+.admin-card {
+  padding: 26rpx;
+  border-radius: 12rpx;
+  background: rgba(255, 248, 231, 0.08);
+}
+
+.theme-modern .admin-card {
+  background: #f5f7fb;
+}
+
+.admin-card--screen {
+  background:
+    linear-gradient(90deg, rgba(107, 226, 255, 0.12) 1px, transparent 1px),
+    rgba(255, 248, 231, 0.08);
+  background-size: 28rpx 28rpx;
+}
+
+.admin-card__metric,
+.admin-card__title,
+.admin-card__desc {
+  display: block;
+}
+
+.admin-card__metric {
+  color: #ff7a2f;
+  font-size: 58rpx;
+  font-weight: 900;
+}
+
+.admin-card__title {
+  margin-top: 8rpx;
+  font-size: 30rpx;
+  font-weight: 800;
+}
+
+.admin-card__desc {
+  margin-top: 10rpx;
+  color: rgba(255, 248, 231, 0.7);
+  font-size: 25rpx;
+  line-height: 1.55;
+}
+
+.theme-modern .admin-card__desc {
+  color: #637087;
+}
+
+.admin-button {
+  margin-top: 24rpx;
+}
+
+.openid-box {
+  padding: 18rpx;
+  border-radius: 10rpx;
+  background: rgba(16, 27, 56, 0.38);
+  border: 1rpx solid rgba(107, 226, 255, 0.2);
+}
+
+.theme-modern .openid-box {
+  background: #f5f7fb;
+  border-color: #d9e1ee;
+}
+
+.openid-box__label,
+.openid-box__value {
+  display: block;
+}
+
+.openid-box__label {
+  color: #6be2ff;
+  font-size: 22rpx;
+}
+
+.theme-modern .openid-box__label {
+  color: #2f6fed;
+}
+
+.openid-box__value {
+  margin-top: 8rpx;
+  word-break: break-all;
+  color: rgba(255, 248, 231, 0.72);
+  font-size: 22rpx;
+  line-height: 1.45;
+}
+
+.theme-modern .openid-box__value {
+  color: #637087;
+}
+
+.empty-line {
+  display: block;
+  margin-top: 10rpx;
+  word-break: break-all;
+  line-height: 1.5;
+}
+
+.cloud-step {
+  display: flex;
+  align-items: flex-start;
+  gap: 18rpx;
+  margin-top: 18rpx;
+  padding: 18rpx;
+  border-radius: 10rpx;
+  background: rgba(255, 248, 231, 0.08);
+}
+
+.theme-modern .cloud-step {
+  background: #f5f7fb;
+}
+
+.cloud-step__index {
+  color: #ffbf66;
+  font-size: 24rpx;
+  font-weight: 800;
+}
+
+.theme-modern .cloud-step__index {
+  color: #2f6fed;
+}
+
+.cloud-step__text {
+  flex: 1;
+  font-size: 25rpx;
+  line-height: 1.5;
+}

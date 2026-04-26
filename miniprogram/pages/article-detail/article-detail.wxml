@@ -1,0 +1,15 @@
+<view class="page article-detail {{themeClass}}">
+  <block wx:if="{{article}}">
+    <view class="tag-row">
+      <text wx:for="{{article.tags}}" wx:key="*this" class="tag">{{item}}</text>
+    </view>
+    <text class="page-title detail-title">{{article.title}}</text>
+    <text class="page-subtitle muted">{{article.summary}}</text>
+
+    <section-panel title="正文" note="示例内容用于演示科普阅读体验。">
+      <text wx:for="{{article.body}}" wx:key="*this" class="paragraph">{{item}}</text>
+    </section-panel>
+  </block>
+
+  <view wx:else class="empty-state">没有找到这篇内容。</view>
+</view>

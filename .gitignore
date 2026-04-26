@@ -1,0 +1,9 @@
+# 微信开发者工具和本地系统生成文件
+node_modules/
+miniprogram_npm/
+dist/
+.DS_Store
+Thumbs.db
+
+# 开发者个人配置，避免把本机路径/账号设置误提交
+project.private.config.json

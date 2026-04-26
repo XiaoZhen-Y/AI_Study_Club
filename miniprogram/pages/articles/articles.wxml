@@ -1,0 +1,21 @@
+<view class="page articles {{themeClass}}">
+  <text class="page-title">小科普</text>
+  <text class="page-subtitle muted">V0 使用本地静态内容，后续可接云数据库或公司内容后台。</text>
+
+  <view class="article-list">
+    <view
+      wx:for="{{articles}}"
+      wx:key="id"
+      class="article-card"
+      data-id="{{item.id}}"
+      bindtap="openArticle"
+    >
+      <view class="tag-row">
+        <text wx:for="{{item.tags}}" wx:key="*this" class="tag">{{item}}</text>
+      </view>
+      <text class="article-card__title">{{item.title}}</text>
+      <text class="article-card__summary">{{item.summary}}</text>
+      <text class="article-card__date">{{item.publishedAt}}</text>
+    </view>
+  </view>
+</view>

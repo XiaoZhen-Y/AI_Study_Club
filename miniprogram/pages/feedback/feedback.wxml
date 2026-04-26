@@ -1,0 +1,32 @@
+<view class="page feedback {{themeClass}}">
+  <text class="page-title">反馈建议</text>
+  <text class="page-subtitle muted">V0 先保存到本地缓存，正式版可替换为云函数提交。</text>
+
+  <section-panel title="提交反馈" note="可以写想学的主题、对活动形式的建议或发现的问题。">
+    <view class="field">
+      <text class="field-label">类型</text>
+      <picker mode="selector" range="{{typeOptions}}" value="{{typeIndex}}" bindchange="onTypeChange">
+        <view class="picker-box">{{form.type}}</view>
+      </picker>
+    </view>
+    <view class="field">
+      <text class="field-label">内容</text>
+      <textarea class="textarea" value="{{form.content}}" placeholder="请输入反馈内容" bindinput="onContentInput" />
+    </view>
+    <view class="field">
+      <text class="field-label">联系方式（可选）</text>
+      <input class="input" value="{{form.contact}}" placeholder="微信 / 邮箱 / 企业微信" bindinput="onContactInput" />
+    </view>
+    <button class="primary-button submit-button" bindtap="submitFeedback">提交反馈</button>
+  </section-panel>
+
+  <section-panel title="最近提交" note="仅展示当前设备的本地记录。">
+    <view wx:if="{{feedbacks.length}}">
+      <view wx:for="{{feedbacks}}" wx:key="id" class="feedback-item">
+        <text class="feedback-item__type">{{item.type}}</text>
+        <text class="feedback-item__content">{{item.content}}</text>
+      </view>
+    </view>
+    <view wx:else class="empty-state">还没有反馈记录。</view>
+  </section-panel>
+</view>

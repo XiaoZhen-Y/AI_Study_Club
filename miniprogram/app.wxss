@@ -1,0 +1,171 @@
+/* 全局样式：只放跨页面通用的排版、按钮、表单和主题基础类。 */
+page {
+  min-height: 100%;
+  background: #16244a;
+  color: #fff8e7;
+  font-family: "PingFang SC", "Microsoft YaHei", sans-serif;
+}
+
+view,
+text,
+input,
+textarea,
+button {
+  box-sizing: border-box;
+}
+
+.page {
+  min-height: 100vh;
+  padding: 32rpx 32rpx 48rpx;
+}
+
+/* 复古未来主义主题：NASA 风的深靛蓝宇宙底、暖白舱壁和航天橙点缀。 */
+.theme-retro {
+  background:
+    radial-gradient(circle at 18% 8%, rgba(107, 226, 255, 0.24) 0, transparent 180rpx),
+    radial-gradient(circle at 86% 16%, rgba(255, 122, 47, 0.24) 0, transparent 150rpx),
+    linear-gradient(145deg, #16244a 0%, #203b68 50%, #f5e8c8 160%);
+  color: #fff8e7;
+}
+
+/* 现代清爽主题：保留同一套结构，只替换为更克制的企业内训气质。 */
+.theme-modern {
+  background: linear-gradient(180deg, #f6f8fb 0%, #e9eef5 100%);
+  color: #172033;
+}
+
+.muted {
+  color: rgba(255, 248, 231, 0.72);
+}
+
+.theme-modern .muted {
+  color: #637087;
+}
+
+.page-title {
+  display: block;
+  font-size: 48rpx;
+  font-weight: 800;
+  line-height: 1.16;
+  letter-spacing: 0;
+}
+
+.page-subtitle {
+  display: block;
+  margin-top: 16rpx;
+  font-size: 26rpx;
+  line-height: 1.7;
+}
+
+.primary-button,
+.ghost-button,
+.dangerless-button {
+  min-height: 80rpx;
+  border-radius: 12rpx;
+  font-size: 28rpx;
+  line-height: 80rpx;
+  border: 0;
+}
+
+.primary-button {
+  color: #fff8e7;
+  background: #ff7a2f;
+  box-shadow: 0 12rpx 30rpx rgba(255, 122, 47, 0.24);
+}
+
+.theme-modern .primary-button {
+  color: #ffffff;
+  background: #2f6fed;
+  box-shadow: 0 10rpx 28rpx rgba(47, 111, 237, 0.18);
+}
+
+.ghost-button {
+  color: #fff8e7;
+  background: rgba(255, 248, 231, 0.11);
+  border: 1rpx solid rgba(255, 248, 231, 0.26);
+}
+
+.theme-modern .ghost-button {
+  color: #172033;
+  background: #ffffff;
+  border-color: #d9e1ee;
+}
+
+.dangerless-button {
+  color: #ffbf66;
+  background: rgba(255, 122, 47, 0.14);
+  border: 1rpx solid rgba(255, 122, 47, 0.3);
+}
+
+.input,
+.textarea,
+.picker-box {
+  width: 100%;
+  min-height: 84rpx;
+  padding: 20rpx 22rpx;
+  border-radius: 12rpx;
+  color: #fff8e7;
+  background: rgba(16, 27, 56, 0.56);
+  border: 1rpx solid rgba(107, 226, 255, 0.24);
+  font-size: 28rpx;
+}
+
+.theme-modern .input,
+.theme-modern .textarea,
+.theme-modern .picker-box {
+  color: #172033;
+  background: #ffffff;
+  border-color: #d9e1ee;
+}
+
+.textarea {
+  min-height: 220rpx;
+  line-height: 1.55;
+}
+
+.field {
+  margin-top: 28rpx;
+}
+
+.field-label {
+  display: block;
+  margin-bottom: 12rpx;
+  font-size: 24rpx;
+  color: rgba(255, 248, 231, 0.72);
+}
+
+.theme-modern .field-label {
+  color: #637087;
+}
+
+.tag-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12rpx;
+}
+
+.tag {
+  padding: 8rpx 14rpx;
+  border-radius: 8rpx;
+  font-size: 22rpx;
+  color: #6be2ff;
+  background: rgba(107, 226, 255, 0.13);
+}
+
+.theme-modern .tag {
+  color: #2f6fed;
+  background: #e8f0ff;
+}
+
+.empty-state {
+  padding: 42rpx 28rpx;
+  border-radius: 12rpx;
+  text-align: center;
+  color: rgba(255, 248, 231, 0.66);
+  border: 1rpx dashed rgba(255, 248, 231, 0.32);
+}
+
+.theme-modern .empty-state {
+  color: #637087;
+  border-color: #ccd6e5;
+}

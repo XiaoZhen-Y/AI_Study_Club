@@ -1,0 +1,45 @@
+<!-- 管理员控制台：V0 只做入口和说明，不做真实云端权限。 -->
+<view class="page admin {{themeClass}}">
+  <view class="admin-hero">
+    <text class="eyebrow">MISSION CONTROL</text>
+    <text class="page-title">管理员控制台</text>
+    <text class="page-subtitle muted">当前是本地模拟版本，用于提前规划问卷设置和大屏能力。</text>
+  </view>
+
+  <view wx:if="{{isAdmin}}">
+    <section-panel title="问卷设置" note="V0 暂不写云端，只展示后续管理入口。">
+      <view class="admin-card">
+        <text class="admin-card__metric">{{pollCount}}</text>
+        <text class="admin-card__title">当前模拟问卷</text>
+        <text class="admin-card__desc">正式版可在这里新增、编辑、发布或关闭投票问卷。</text>
+      </view>
+      <button class="ghost-button admin-button" data-path="/pages/polls/polls" bindtap="goPage">查看当前投票</button>
+    </section-panel>
+
+    <section-panel title="大屏模式" note="小程序大屏先保留，Web 大屏后续接云开发再做。">
+      <view class="admin-card admin-card--screen">
+        <text class="admin-card__metric">{{feedbackCount}}</text>
+        <text class="admin-card__title">本地反馈记录</text>
+        <text class="admin-card__desc">正式版大屏会监听云数据库投票统计，实现多人实时刷新。</text>
+      </view>
+      <button class="primary-button admin-button" data-path="/pages/bigscreen/bigscreen" bindtap="goPage">打开小程序大屏</button>
+    </section-panel>
+
+    <section-panel title="云开发升级步骤" note="这些是正式实现管理员功能需要补的后端能力。">
+      <view class="openid-box">
+        <text class="openid-box__label">当前 openid</text>
+        <text class="openid-box__value">{{openid || '未启用云开发，暂无 openid'}}</text>
+      </view>
+      <view wx:for="{{cloudSteps}}" wx:key="*this" class="cloud-step">
+        <text class="cloud-step__index">0{{index + 1}}</text>
+        <text class="cloud-step__text">{{item}}</text>
+      </view>
+    </section-panel>
+  </view>
+
+  <view wx:else class="empty-state">
+    <text class="empty-line">当前没有管理员权限。</text>
+    <text class="empty-line">openid：{{openid || '未启用云开发，暂无 openid'}}</text>
+    <text class="empty-line">本地模式可回到“我的”页开启模拟；云开发模式请把 openid 加入 adminUsers 集合。</text>
+  </view>
+</view>

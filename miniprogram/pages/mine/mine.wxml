@@ -1,0 +1,48 @@
+<!-- 我的页：承载个人资料、反馈、主题切换和本地管理员模拟入口。 -->
+<view class="page mine {{themeClass}}">
+  <view class="star-layer"></view>
+  <view class="mine-hero">
+    <view class="mission-patch">
+      <text class="mission-patch__main">{{avatarText}}</text>
+      <text class="mission-patch__sub">CREW</text>
+    </view>
+    <view class="mine-hero__copy">
+      <text class="eyebrow">PERSONAL CONSOLE</text>
+      <text class="page-title">我的任务台</text>
+      <text class="page-subtitle muted">资料、反馈与管理员入口都放在这里，首页就可以专注学习和投票。</text>
+    </view>
+  </view>
+
+  <section-panel title="成员资料" note="V0 数据只保存在当前设备本地缓存。">
+    <view wx:if="{{profile}}" class="profile-summary">
+      <text class="profile-summary__name">{{profile.name}}</text>
+      <text class="profile-summary__meta">{{profile.department}} · {{profile.role}}</text>
+    </view>
+    <view wx:else class="empty-state">还没有填写资料。</view>
+    <button class="primary-button mine-button" data-path="/pages/profile/profile" bindtap="goPage">编辑资料</button>
+  </section-panel>
+
+  <section-panel title="研习社设置" note="主题只影响本机显示，不会同步到其他人。">
+    <view class="setting-row">
+      <view>
+        <text class="setting-row__label">当前视觉</text>
+        <text class="setting-row__value">{{themeLabel}}</text>
+        <text class="setting-row__hint">{{cloudModeText}}</text>
+      </view>
+      <button class="ghost-button setting-row__button" bindtap="switchTheme">切换</button>
+    </view>
+    <button class="ghost-button mine-button" data-path="/pages/feedback/feedback" bindtap="goPage">反馈建议</button>
+  </section-panel>
+
+  <section-panel title="管理员入口" note="{{adminStatusText}}">
+    <view class="admin-orbit">
+      <view class="admin-orbit__ring"></view>
+      <view class="admin-orbit__content">
+        <text class="admin-orbit__code">MISSION CTRL</text>
+        <text class="admin-orbit__desc">V0 仅做本地模拟。正式版需要云函数校验管理员身份。</text>
+      </view>
+    </view>
+    <button class="dangerless-button mine-button" bindtap="toggleAdmin">{{isAdmin ? '关闭本地管理员模拟' : '开启本地管理员模拟'}}</button>
+    <button wx:if="{{isAdmin || isCloudMode}}" class="primary-button mine-button" data-path="/pages/admin/admin" bindtap="goPage">进入管理员控制台</button>
+  </section-panel>
+</view>

@@ -1,0 +1,286 @@
+.home {
+  position: relative;
+  overflow: hidden;
+  padding-bottom: 56rpx;
+}
+
+.space-field {
+  position: absolute;
+  left: 0;
+  right: 0;
+  top: 0;
+  bottom: 0;
+  pointer-events: none;
+}
+
+.space-field__star {
+  position: absolute;
+  width: 8rpx;
+  height: 8rpx;
+  border-radius: 50%;
+  background: #fff8e7;
+  box-shadow: 0 0 18rpx rgba(255, 248, 231, 0.72);
+}
+
+.space-field__star--one {
+  left: 72rpx;
+  top: 82rpx;
+}
+
+.space-field__star--two {
+  right: 108rpx;
+  top: 176rpx;
+  width: 6rpx;
+  height: 6rpx;
+  background: #6be2ff;
+}
+
+.space-field__star--three {
+  left: 54%;
+  top: 42rpx;
+  width: 5rpx;
+  height: 5rpx;
+  background: #ffbf66;
+}
+
+.mission-hero {
+  position: relative;
+  z-index: 1;
+  display: flex;
+  align-items: center;
+  gap: 26rpx;
+  padding-top: 20rpx;
+}
+
+.orbital-window {
+  position: relative;
+  width: 172rpx;
+  height: 172rpx;
+  border-radius: 50%;
+  background: #fff8e7;
+  border: 8rpx solid rgba(255, 248, 231, 0.62);
+  box-shadow: 0 18rpx 42rpx rgba(8, 16, 38, 0.2);
+}
+
+.orbital-window__ring {
+  position: absolute;
+  left: 28rpx;
+  top: 38rpx;
+  width: 108rpx;
+  height: 88rpx;
+  border: 3rpx solid rgba(22, 36, 74, 0.42);
+  border-radius: 50%;
+  transform: rotate(-22deg);
+}
+
+.orbital-window__planet {
+  position: absolute;
+  left: 54rpx;
+  top: 54rpx;
+  width: 58rpx;
+  height: 58rpx;
+  border-radius: 50%;
+  background: linear-gradient(145deg, #ff7a2f, #ffbf66);
+}
+
+.orbital-window__probe {
+  position: absolute;
+  right: 34rpx;
+  top: 34rpx;
+  width: 20rpx;
+  height: 20rpx;
+  border-radius: 50%;
+  background: #6be2ff;
+}
+
+.theme-modern .orbital-window {
+  background: #ffffff;
+  border-color: #e3e9f2;
+}
+
+.mission-hero__copy {
+  flex: 1;
+  min-width: 0;
+}
+
+.eyebrow {
+  display: block;
+  margin-bottom: 8rpx;
+  color: #6be2ff;
+  font-size: 20rpx;
+  letter-spacing: 2rpx;
+}
+
+.theme-modern .eyebrow {
+  color: #2f6fed;
+}
+
+.telemetry-strip {
+  position: relative;
+  z-index: 1;
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 14rpx;
+  margin-top: 30rpx;
+}
+
+.telemetry {
+  min-height: 118rpx;
+  padding: 18rpx 12rpx;
+  border-radius: 12rpx;
+  text-align: center;
+  background: rgba(255, 248, 231, 0.16);
+  border: 1rpx solid rgba(255, 248, 231, 0.2);
+}
+
+.theme-modern .telemetry {
+  background: #ffffff;
+  border-color: #d9e1ee;
+}
+
+.telemetry__value,
+.telemetry__label {
+  display: block;
+}
+
+.telemetry__value {
+  color: #ffbf66;
+  font-size: 42rpx;
+  font-weight: 900;
+}
+
+.theme-modern .telemetry__value {
+  color: #2f6fed;
+}
+
+.telemetry__label {
+  margin-top: 6rpx;
+  color: rgba(255, 248, 231, 0.7);
+  font-size: 22rpx;
+}
+
+.theme-modern .telemetry__label {
+  color: #637087;
+}
+
+.mission-card {
+  position: relative;
+  display: flex;
+  gap: 22rpx;
+  min-height: 164rpx;
+  margin-top: 18rpx;
+  padding: 22rpx;
+  overflow: hidden;
+  border-radius: 12rpx;
+  background: rgba(255, 248, 231, 0.1);
+  border: 1rpx solid rgba(255, 248, 231, 0.16);
+}
+
+.theme-modern .mission-card {
+  background: #f5f7fb;
+  border-color: #d9e1ee;
+}
+
+.mission-card::after {
+  content: "";
+  position: absolute;
+  right: -30rpx;
+  bottom: -60rpx;
+  width: 170rpx;
+  height: 170rpx;
+  border-radius: 50%;
+  border: 2rpx solid rgba(107, 226, 255, 0.2);
+}
+
+.mission-card__signal {
+  width: 64rpx;
+  height: 64rpx;
+  flex: 0 0 64rpx;
+  margin-top: 6rpx;
+  border-radius: 50%;
+  border: 3rpx solid #6be2ff;
+  box-shadow: inset 0 0 0 14rpx rgba(107, 226, 255, 0.12);
+}
+
+.mission-card--orange .mission-card__signal {
+  border-color: #ff7a2f;
+  box-shadow: inset 0 0 0 14rpx rgba(255, 122, 47, 0.14);
+}
+
+.mission-card--cream .mission-card__signal {
+  border-color: #ffbf66;
+  box-shadow: inset 0 0 0 14rpx rgba(255, 191, 102, 0.14);
+}
+
+.mission-card__copy {
+  position: relative;
+  z-index: 1;
+  flex: 1;
+  min-width: 0;
+}
+
+.mission-card__code,
+.mission-card__title,
+.mission-card__desc {
+  display: block;
+}
+
+.mission-card__code {
+  color: #6be2ff;
+  font-size: 20rpx;
+  letter-spacing: 2rpx;
+}
+
+.mission-card--orange .mission-card__code {
+  color: #ffbf66;
+}
+
+.theme-modern .mission-card__code {
+  color: #2f6fed;
+}
+
+.mission-card__title {
+  margin-top: 8rpx;
+  font-size: 30rpx;
+  font-weight: 800;
+}
+
+.mission-card__desc {
+  margin-top: 10rpx;
+  color: rgba(255, 248, 231, 0.7);
+  font-size: 24rpx;
+  line-height: 1.5;
+}
+
+.theme-modern .mission-card__desc {
+  color: #637087;
+}
+
+.notice-board {
+  padding: 22rpx;
+  border-radius: 12rpx;
+  background:
+    linear-gradient(90deg, rgba(107, 226, 255, 0.14) 1px, transparent 1px),
+    rgba(255, 248, 231, 0.08);
+  background-size: 30rpx 30rpx;
+}
+
+.theme-modern .notice-board {
+  background: #f5f7fb;
+}
+
+.notice-board__line {
+  display: block;
+  margin-top: 12rpx;
+  color: rgba(255, 248, 231, 0.75);
+  font-size: 24rpx;
+  line-height: 1.5;
+}
+
+.notice-board__line:first-child {
+  margin-top: 0;
+}
+
+.theme-modern .notice-board__line {
+  color: #637087;
+}

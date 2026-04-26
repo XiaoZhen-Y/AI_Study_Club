@@ -1,0 +1,27 @@
+<view class="page bigscreen {{themeClass}}">
+  <view class="screen-header">
+    <view>
+      <text class="page-title">投票大屏</text>
+      <text class="page-subtitle muted">本地模拟实时刷新 · {{updatedAtText}}</text>
+    </view>
+    <button class="ghost-button refresh-button" bindtap="refreshStats">刷新</button>
+  </view>
+
+  <view wx:for="{{pollStats}}" wx:key="id" class="screen-block">
+    <text class="screen-block__title">{{item.title}}</text>
+    <text class="screen-block__total">总票数 {{item.total}}</text>
+
+    <view class="ranking">
+      <view wx:for="{{item.options}}" wx:for-item="option" wx:key="id" class="ranking__row">
+        <view class="ranking__label">
+          <text class="ranking__name">{{option.text}}</text>
+          <text class="ranking__meta">{{option.count}}票</text>
+        </view>
+        <view class="ranking__track">
+          <view class="ranking__bar" style="width: {{option.percent}}%;"></view>
+        </view>
+        <text class="ranking__percent">{{option.percent}}%</text>
+      </view>
+    </view>
+  </view>
+</view>

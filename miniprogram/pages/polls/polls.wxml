@@ -1,0 +1,31 @@
+<view class="page polls {{themeClass}}">
+  <text class="page-title">投票</text>
+  <text class="page-subtitle muted">当前结果由本地模拟数据计算；正式版可替换为云数据库实时统计。</text>
+
+  <button class="dangerless-button bigscreen-entry" bindtap="openBigscreen">查看大屏模式</button>
+
+  <view wx:for="{{pollStats}}" wx:key="id" class="poll-card">
+    <text class="poll-card__title">{{item.title}}</text>
+    <text class="poll-card__desc">{{item.description}}</text>
+
+    <view class="option-list">
+      <view
+        wx:for="{{item.options}}"
+        wx:for-item="option"
+        wx:key="id"
+        class="option {{item.selectedOptionId === option.id ? 'option--selected' : ''}}"
+        data-poll-id="{{item.id}}"
+        data-option-id="{{option.id}}"
+        bindtap="vote"
+      >
+        <view class="option__top">
+          <text class="option__text">{{option.text}}</text>
+          <text class="option__count">{{option.count}}票 · {{option.percent}}%</text>
+        </view>
+        <view class="option__track">
+          <view class="option__bar" style="width: {{option.percent}}%;"></view>
+        </view>
+      </view>
+    </view>
+  </view>
+</view>

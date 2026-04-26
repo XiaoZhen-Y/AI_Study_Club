@@ -1,0 +1,61 @@
+<!-- 首页：只承载学习、投票和活动大屏，不再把个人/管理员功能挤在一起。 -->
+<view class="page home {{themeClass}}">
+  <view class="space-field">
+    <view class="space-field__star space-field__star--one"></view>
+    <view class="space-field__star space-field__star--two"></view>
+    <view class="space-field__star space-field__star--three"></view>
+  </view>
+
+  <view class="mission-hero">
+    <view class="orbital-window">
+      <view class="orbital-window__ring"></view>
+      <view class="orbital-window__planet"></view>
+      <view class="orbital-window__probe"></view>
+    </view>
+    <view class="mission-hero__copy">
+      <text class="eyebrow">AI STUDY CLUB · MISSION 01</text>
+      <text class="page-title">AI研习社</text>
+      <text class="page-subtitle muted">像任务控制台一样组织学习、投票和现场展示。当前为本地模拟数据版本。</text>
+    </view>
+  </view>
+
+  <view class="telemetry-strip">
+    <view class="telemetry">
+      <text class="telemetry__value">{{articleCount}}</text>
+      <text class="telemetry__label">科普条目</text>
+    </view>
+    <view class="telemetry">
+      <text class="telemetry__value">{{pollCount}}</text>
+      <text class="telemetry__label">投票任务</text>
+    </view>
+    <view class="telemetry">
+      <text class="telemetry__value">{{totalVotes}}</text>
+      <text class="telemetry__label">模拟票数</text>
+    </view>
+  </view>
+
+  <section-panel title="今日任务" note="首页只放研习相关模块；个人资料和管理员入口已移到“我的”。">
+    <view
+      wx:for="{{missionCards}}"
+      wx:key="path"
+      class="mission-card mission-card--{{item.tone}}"
+      data-path="{{item.path}}"
+      bindtap="goPage"
+    >
+      <view class="mission-card__signal"></view>
+      <view class="mission-card__copy">
+        <text class="mission-card__code">{{item.code}}</text>
+        <text class="mission-card__title">{{item.title}}</text>
+        <text class="mission-card__desc">{{item.desc}}</text>
+      </view>
+    </view>
+  </section-panel>
+
+  <section-panel title="活动提示" note="大屏实时和问卷设置正式版建议接云开发。">
+    <view class="notice-board">
+      <text class="notice-board__line">V0：本地模拟投票和大屏刷新。</text>
+      <text class="notice-board__line">V1：云数据库保存投票，watch() 推送到大屏。</text>
+      <text class="notice-board__line">管理员：从“我的”开启本地模拟入口查看结构。</text>
+    </view>
+  </section-panel>
+</view>

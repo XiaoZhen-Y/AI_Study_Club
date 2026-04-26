@@ -1,0 +1,8 @@
+<!-- 通用面板组件：页面通过 slot 放入具体内容。 -->
+<view class="section-panel {{tone}}">
+  <view wx:if="{{title || note}}" class="section-panel__header">
+    <text wx:if="{{title}}" class="section-panel__title">{{title}}</text>
+    <text wx:if="{{note}}" class="section-panel__note">{{note}}</text>
+  </view>
+  <slot></slot>
+</view>

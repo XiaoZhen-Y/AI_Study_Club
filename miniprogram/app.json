@@ -1,0 +1,41 @@
+{
+  "pages": [
+    "pages/home/home",
+    "pages/mine/mine",
+    "pages/profile/profile",
+    "pages/articles/articles",
+    "pages/article-detail/article-detail",
+    "pages/polls/polls",
+    "pages/bigscreen/bigscreen",
+    "pages/feedback/feedback",
+    "pages/admin/admin"
+  ],
+  "window": {
+    "navigationBarTitleText": "AI研习社",
+    "navigationBarBackgroundColor": "#16244a",
+    "navigationBarTextStyle": "white",
+    "backgroundColor": "#16244a",
+    "backgroundTextStyle": "light"
+  },
+  "tabBar": {
+    "color": "#6c768c",
+    "selectedColor": "#ff7a2f",
+    "backgroundColor": "#fff8e7",
+    "borderStyle": "white",
+    "list": [
+      {
+        "pagePath": "pages/home/home",
+        "text": "首页"
+      },
+      {
+        "pagePath": "pages/mine/mine",
+        "text": "我的"
+      }
+    ]
+  },
+  "usingComponents": {
+    "section-panel": "/components/section-panel/section-panel"
+  },
+  "style": "v2",
+  "sitemapLocation": "sitemap.json"
+}

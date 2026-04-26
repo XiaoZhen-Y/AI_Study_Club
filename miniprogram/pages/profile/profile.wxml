@@ -1,0 +1,26 @@
+<view class="page profile {{themeClass}}">
+  <text class="page-title">登录资料</text>
+  <text class="page-subtitle muted">先用本地缓存记录身份，后续可替换为 wx.login + 云函数。</text>
+
+  <section-panel title="微信登录状态" note="{{loginTip}}">
+    <button class="ghost-button" bindtap="tryWxLogin">刷新微信登录凭证</button>
+  </section-panel>
+
+  <section-panel title="我的资料" note="这些信息只保存在当前手机/开发者工具缓存中。">
+    <view class="field">
+      <text class="field-label">姓名</text>
+      <input class="input" value="{{form.name}}" placeholder="请输入姓名" bindinput="onNameInput" />
+    </view>
+    <view class="field">
+      <text class="field-label">部门</text>
+      <input class="input" value="{{form.department}}" placeholder="例如：产品部 / 技术部 / 运营部" bindinput="onDepartmentInput" />
+    </view>
+    <view class="field">
+      <text class="field-label">身份</text>
+      <picker mode="selector" range="{{roleOptions}}" value="{{roleIndex}}" bindchange="onRoleChange">
+        <view class="picker-box">{{form.role}}</view>
+      </picker>
+    </view>
+    <button class="primary-button save-button" bindtap="saveProfile">保存资料</button>
+  </section-panel>
+</view>
